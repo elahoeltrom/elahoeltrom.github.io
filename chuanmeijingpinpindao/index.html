@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒精品频道_传媒精品频道官网_传媒精品内容平台</title>
+<meta name="description" content="传媒精品频道官方网站，汇聚传媒精品内容策划、精品频道运营、短视频与纪录片制作、品牌传播服务，为行业提供可信赖的传媒精品内容与合作方案。">
+<meta name="keywords" content="传媒精品频道,传媒精品,传媒精品内容,精品频道运营">
+<meta property="og:title" content="传媒精品频道_传媒精品频道官网_传媒精品内容平台">
+<meta property="og:description" content="传媒精品频道官方网站，汇聚传媒精品内容策划、精品频道运营、短视频与纪录片制作、品牌传播服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#123a63;
+  --brand-2:#1e5f8f;
+  --accent:#e8672a;
+  --accent-soft:#fdeee6;
+  --ink:#1a2330;
+  --ink-2:#43536a;
+  --line:#dbe3ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,99,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:none;
+  width:44px;height:42px;border-radius:10px;cursor:pointer;
+  font-size:1.2rem;line-height:1;
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.main-nav ul{display:flex;gap:.2rem;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--accent-soft);color:var(--brand);outline:none;
+}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem;
+  background:#fff;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:9.5rem;
+  font-family:inherit;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--accent);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(110deg,#0e2c4c 0%,#123a63 45%,#1e5f8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;
+  width:56vw;height:56vw;border-radius:50%;
+  background:radial-gradient(circle at 32% 32%,rgba(232,103,42,.42),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 3.4rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  background:rgba(255,255,255,.14);padding:.32rem .9rem;border-radius:999px;
+  margin-bottom:1rem;color:#ffd9c4;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);
+  font-weight:800;letter-spacing:.5px;
+}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.08rem);color:#d7e5f2;max-width:38rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+  border:none;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,103,42,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#f27a41;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.3);
+  border:3px solid rgba(255,255,255,.16);
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem 2.6rem;margin-top:2.1rem;
+  padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18);
+}
+.hero-stats div span{display:block;}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:#ffd9c4;}
+.hero-stats .lab{font-size:.82rem;color:#c4d7e8;letter-spacing:.5px;}
+
+/* ---------- section common ---------- */
+section{padding:3.6rem 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:800;color:var(--brand);
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;
+  border-radius:3px;background:var(--accent);
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.alt{background:#fff;}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.about-text p{color:var(--ink-2);margin:0 0 1rem;font-size:.98rem;}
+.about-text strong{color:var(--brand);}
+.check-list li{
+  position:relative;padding-left:1.55rem;margin-bottom:.55rem;
+  color:var(--ink-2);font-size:.95rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+
+/* ---------- services ---------- */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:0 2px 10px rgba(18,58,99,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d7e8;}
+.card-ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.3rem;font-weight:800;
+  margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--brand);}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem;}
+.card .tag-row{margin-top:auto;display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  font-size:.74rem;background:#eef4fa;color:var(--brand-2);
+  padding:.18rem .6rem;border-radius:999px;font-weight:600;
+}
+
+/* ---------- filter / programs ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  font-family:inherit;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.program-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;
+}
+.program{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(18,58,99,.05);
+  transition:transform .22s,box-shadow .22s,opacity .2s;
+  display:flex;flex-direction:column;
+}
+.program:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.program-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e6eef6;}
+.program-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.program:hover .program-media img{transform:scale(1.06);}
+.program-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(232,103,42,.94);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.program-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.program-body h3{font-size:1rem;color:var(--brand);margin-bottom:.4rem;}
+.program-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.9rem;}
+.program-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .8rem;cursor:pointer;
+  font-size:.84rem;color:var(--ink-2);font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.like-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;}
+.mini-link{font-size:.84rem;color:var(--brand-2);font-weight:600;}
+.mini-link:hover{text-decoration:underline;}
+.no-result{
+  padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),var(--accent));
+}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{font-size:1rem;color:var(--brand);margin-bottom:.25rem;}
+.tl-item .tl-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.tl-item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:1.3rem;}
+.voice{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  display:flex;gap:.9rem;align-items:flex-start;
+}
+.voice img{width:54px;height:54px;border-radius:50%;object-fit:cover;flex:0 0 auto;}
+.voice blockquote{margin:0 0 .5rem;font-size:.93rem;color:var(--ink-2);}
+.voice cite{font-style:normal;font-size:.85rem;color:var(--brand);font-weight:700;}
+.voice small{display:block;color:#7b8a9c;font-size:.78rem;}
+
+/* ---------- faq ---------- */
+.faq{max-width:52rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f6f9fc;}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px;}
+.faq-q .arrow{color:var(--accent);transition:transform .25s;font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- contact / cta ---------- */
+.cta{
+  background:linear-gradient(115deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.75rem);}
+.cta p{color:#d7e5f2;margin:0 0 1.3rem;font-size:.96rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c2d6e8;}
+.cta-form input:focus{outline:2px solid #ffd9c4;background:rgba(255,255,255,.2);}
+.cta-side{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.3rem;
+}
+.cta-side h3{font-size:1rem;color:#ffd9c4;margin-bottom:.6rem;}
+.cta-side li{font-size:.9rem;color:#d7e5f2;margin-bottom:.4rem;}
+.copy-line{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.35rem .9rem;
+  color:#fff;font-size:.85rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.copy-line:hover{background:rgba(255,255,255,.26);}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(18,58,99,.3);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(18,58,99,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0f2c49;color:#b9cde0;padding:2.6rem 0 1.4rem;margin-top:3rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;
+}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer a{color:#b9cde0;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:#ffd9c4;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer p{font-size:.88rem;color:#94aec6;margin:.4rem 0;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8ba5bd;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:.6rem;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.8rem 0;}
+  .hero-figure{order:-1;max-width:560px;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:7rem;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(18,58,99,.08);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.4rem 1.2rem 1rem;}
+  .main-nav a{padding:.65rem .6rem;font-size:.96rem;}
+  .header-bar{flex-wrap:wrap;}
+  .search-box{order:3;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  section{padding:2.6rem 0;}
+  .hero-stats{gap:1.2rem 1.8rem;}
+}
+@media (max-width:520px){
+  .wrap{width:min(100% - 1.6rem,var(--maxw));}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.8rem 1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a href="#top" class="logo" aria-label="传媒精品频道 首页">
+      <span class="logo-mark" aria-hidden="true">传</span>
+      传媒精品频道
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">频道简介</a></li>
+        <li><a href="#services">精品服务</a></li>
+        <li><a href="#programs">精品栏目</a></li>
+        <li><a href="#timeline">发展历程</a></li>
+        <li><a href="#voices">观点评价</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索精品栏目" aria-label="搜索精品栏目">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">传媒精品频道 · 内容出品与频道运营</span>
+        <h1>传媒精品频道</h1>
+        <p class="lead">
+          传媒精品频道以专业内容能力为核心，围绕选题策划、纪实拍摄、精品栏目运营与品牌传播，
+          持续输出兼具公信力与观赏性的传媒精品内容，让每一次传播都落到真实的观众与真实的增长上。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看精品栏目</a>
+          <a class="btn btn-ghost" href="#contact">预约方案沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">180+</span><span class="lab">年度精品内容项目</span></div>
+          <div><span class="num">42</span><span class="lab">覆盖城市与区域</span></div>
+          <div><span class="num">6.8亿</span><span class="lab">精品内容累计曝光</span></div>
+          <div><span class="num">96%</span><span class="lab">合作客户续约率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70"
+             alt="传媒精品频道摄制团队在演播室中进行精品节目录制">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于传媒精品频道</h2>
+        <p>一个把内容质量放在第一位的传媒精品平台，用长期主义的选题与制作标准，服务品牌、机构与观众。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            <strong>传媒精品频道</strong>成立于内容行业深度转型的阶段。团队由采编、导演、摄影、后期、运营与数据人员共同组成，
+            我们相信所谓精品，并不是一次性的视觉堆叠，而是从选题判断到成片交付、再到传播落地的完整链路稳定输出。
+          </p>
+          <p>
+            因此，传媒精品频道的每一个项目都遵循同一套底线：选题可被验证、素材来源可追溯、表达方式可被普通观众理解、
+            传播数据可被复盘。无论是纪录片、访谈栏目、企业品牌片，还是精品频道整季内容的运营托管，
+            我们都以同样的标准推进，让内容在专业性与可看性之间取得平衡。
+          </p>
+          <ul class="check-list">
+            <li>选题阶段完成受众画像与传播价值评估，避免无效投入</li>
+            <li>拍摄与后期采用统一视觉规范，保证精品内容风格稳定</li>
+            <li>栏目运营提供排期、标题与分发策略，形成可持续内容节奏</li>
+            <li>项目结束后输出复盘报告，量化观看、互动与转化表现</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70"
+               alt="传媒精品频道编辑团队围绕精品选题进行内容策划讨论">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>传媒精品频道的核心服务</h2>
+        <p>围绕“精品”二字展开的四类服务能力，覆盖从创意源头到传播终点的完整流程。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">策</div>
+          <h3>精品内容策划</h3>
+          <p>从行业议题、受众兴趣与传播目标出发，完成选题库搭建、内容框架设计与拍摄可行性评估，确保传媒精品频道每一条内容都有清晰的立意与落点。</p>
+          <div class="tag-row"><span class="tag">选题策划</span><span class="tag">内容框架</span></div>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">拍</div>
+          <h3>纪实与品牌摄制</h3>
+          <p>专业摄制团队承接纪录片、人物访谈与品牌形象片的拍摄制作，重视真实场景与自然表达，让精品内容的质感来自细节而不是过度包装。</p>
+          <div class="tag-row"><span class="tag">纪录片</span><span class="tag">品牌片</span></div>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">运</div>
+          <h3>精品频道运营</h3>
+          <p>提供频道栏目排期、视觉规范、内容审核与分发布局的整体运营方案，帮助机构以稳定的节奏持续产出传媒精品内容，沉淀自己的内容账号资产。</p>
+          <div class="tag-row"><span class="tag">排期管理</span><span class="tag">分发策略</span></div>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">评</div>
+          <h3>传播效果复盘</h3>
+          <p>以观看完成率、互动深度、搜索热度与线索质量为核心指标，形成可执行的内容优化建议，让下一季的传媒精品频道内容更贴近真实观众需求。</p>
+          <div class="tag-row"><span class="tag">数据复盘</span><span class="tag">优化建议</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精品栏目与代表作品</h2>
+        <p>按内容类型筛选，查看传媒精品频道近年推出的代表性栏目。点击标签即可切换分类。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="栏目分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="talk">人物访谈</button>
+        <button class="chip" data-filter="brand">品牌内容</button>
+        <button class="chip" data-filter="ops">频道运营</button>
+      </div>
+      <div class="program-grid" id="programGrid">
+        <article class="program" data-cat="doc" data-title="匠造纪 纪实纪录片">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道纪录片《匠造纪》的手工制作特写镜头">
+            <span class="program-badge">纪录片</span>
+          </div>
+          <div class="program-body">
+            <h3>《匠造纪》</h3>
+            <p>走访制造业一线，以工厂与手艺人的日常为线索，记录产业升级背后的具体劳动，呈现传媒精品内容的真实质感。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="128" type="button"><span aria-hidden="true">♥</span><span class="cnt">128</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-cat="talk" data-title="对话主理人 人物访谈">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道人物访谈栏目演播室对谈现场">
+            <span class="program-badge">访谈</span>
+          </div>
+          <div class="program-body">
+            <h3>《对话主理人》</h3>
+            <p>与创业者、设计师与一线管理者面对面，用克制而深入的提问追问决策过程，是传媒精品频道口碑稳定的长线栏目。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="214" type="button"><span aria-hidden="true">♥</span><span class="cnt">214</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-cat="brand" data-title="现场力 品牌内容">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道品牌形象片在办公空间中的拍摄场景">
+            <span class="program-badge">品牌片</span>
+          </div>
+          <div class="program-body">
+            <h3>《现场力》</h3>
+            <p>以真实工作现场替代概念宣讲，为成长型企业打造可长期使用的品牌内容资产，突出传媒精品内容的可信表达。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="87" type="button"><span aria-hidden="true">♥</span><span class="cnt">87</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-cat="ops" data-title="频道托管 运营服务">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道运营团队在会议中讨论栏目排期">
+            <span class="program-badge">运营</span>
+          </div>
+          <div class="program-body">
+            <h3>精品频道托管季</h3>
+            <p>按季度承接机构频道的栏目规划、视觉统一与分发协同，帮助合作方稳定输出传媒精品频道的节奏与标准。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="63" type="button"><span aria-hidden="true">♥</span><span class="cnt">63</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-cat="doc" data-title="城市十二时 城市纪实">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道城市纪实栏目拍摄的清晨街区人流">
+            <span class="program-badge">城市</span>
+          </div>
+          <div class="program-body">
+            <h3>《城市十二时》</h3>
+            <p>以一天十二个时间点为结构，记录城市中不同职业的生存状态，用日常切片构成一座城市的完整表情。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="176" type="button"><span aria-hidden="true">♥</span><span class="cnt">176</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-cat="talk" data-title="幕后访谈 创作团队访谈">
+          <div class="program-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="传媒精品频道幕后访谈栏目组在剪辑机房工作">
+            <span class="program-badge">幕后</span>
+          </div>
+          <div class="program-body">
+            <h3>《幕后》短访谈</h3>
+            <p>把镜头转向创作者本身，聊选题取舍与制作细节，让观众理解传媒精品内容，也理解精品内容如何被一步步做出来。</p>
+            <div class="program-foot">
+              <button class="like-btn" data-likes="102" type="button"><span aria-hidden="true">♥</span><span class="cnt">102</span></button>
+              <a class="mini-link" href="#contact">合作咨询</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的精品栏目，试试“纪录”“访谈”或“运营”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>传媒精品频道发展历程</h2>
+        <p>从一支小规模摄制组到完整的精品内容体系，传媒精品频道的每一次升级都源自对内容质量的坚持。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">2016 · 起步</span>
+          <h3>组建纪实摄制小组</h3>
+          <p>以纪录短片切入内容市场，完成第一批产业纪实作品的拍摄与交付，确立了“先看真实，再谈表达”的创作原则。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2019 · 成型</span>
+          <h3>上线精品访谈栏目</h3>
+          <p>推出长线人物访谈栏目，形成稳定更新节奏，栏目口碑带动传媒精品频道的品牌认知度快速提升。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2022 · 扩展</span>
+          <h3>建立频道运营服务线</h3>
+          <p>将内容生产能力沉淀为可复用的运营方法，为合作机构提供整季栏目规划、视觉规范与分发协同服务。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2024 · 深耕</span>
+          <h3>升级制作与复盘标准</h3>
+          <p>引入统一的项目复盘机制，以完成率与线索质量为核心指标，让精品内容的价值可以被量化、被复核。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026 · 当下</span>
+          <h3>多城协同的内容网络</h3>
+          <p>摄制与运营团队覆盖四十余座城市，形成从选题到传播的协同网络，持续输出高标准的传媒精品内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>客户与观众的声音</h2>
+        <p>来自合作机构与长期观众的反馈，是检验传媒精品频道内容标准的直接参照。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="品牌市场负责人李女士的肖像">
+          <div>
+            <blockquote>“他们做的不是包装，而是把我们的真实工作讲清楚了。成片拿给渠道看的时候，转化沟通明显顺畅。” </blockquote>
+            <cite>李女士</cite><small>制造业品牌市场负责人</small>
+          </div>
+        </article>
+        <article class="voice">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="机构内容负责人王先生的肖像">
+          <div>
+            <blockquote>“整季栏目的排期、视觉和发布节奏都给了明确方案，我们内部审核的效率提升了很多，内容更像一个真正的频道。” </blockquote>
+            <cite>王先生</cite><small>行业机构内容负责人</small>
+          </div>
+        </article>
+        <article class="voice">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=120&q=70" alt="长期观众陈女士的肖像">
+          <div>
+            <blockquote>“喜欢这里的内容不急着下结论，把人和事拍完，观众自然会明白。这类精品内容值得被发现。” </blockquote>
+            <cite>陈女士</cite><small>纪录片长期观众</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于传媒精品频道的常见问题</h2>
+        <p>合作前最常被问到的几个问题，集中回答如下。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            传媒精品频道的项目周期一般多久？<span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>单条品牌内容或纪短片通常需要 4 至 6 周，包含前期调研、拍摄与两轮修改；整季栏目运营按季度推进，首期规划约 2 周完成，之后按排期稳定产出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            我们可以参与选题吗？<span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>当然可以。传媒精品频道通常会在选题阶段与客户共同完成一次方向确认，然后由编导团队开展调研并提交候选方案，客户在每个环节都有明确的确认节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            成片交付包含哪些内容？<span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>交付内容包括主片、适配不同平台的竖版与横版剪辑版本、封面与字幕文件，以及项目的传播建议说明。涉及合集的项目还会提供整季视觉规范文档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            内容发布后是否提供复盘？<span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>会。项目上线 30 天后，传媒精品频道团队会整理观看完成率、互动表现与线索质量数据，输出一份可执行的优化建议，供下一阶段内容规划参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            怎样判断是否适合合作？<span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>如果希望用真实内容建立长期信任、并愿意在选题阶段共同投入沟通，通常都非常匹配。若只是需要一次性的视觉展示，我们也会如实说明更适合的替代方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>与传媒精品频道一起，把内容做成资产</h2>
+          <p>留下你的联系方式与项目方向，我们会在一个工作日内与你沟通选题思路与可行性建议。</p>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="text" id="nameInput" placeholder="您的称呼" aria-label="您的称呼" required>
+            <input type="tel" id="phoneInput" placeholder="联系电话" aria-label="联系电话" required>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+          </form>
+        </div>
+        <aside class="cta-side">
+          <h3>联系信息</h3>
+          <ul>
+            <li>合作邮箱：hello@chuanmei-jingpin.example</li>
+            <li>内容咨询：工作日 09:30 - 18:30</li>
+            <li>办公城市：北京 · 上海 · 成都 · 深圳</li>
+          </ul>
+          <button class="copy-line" type="button" id="copyBtn">复制邮箱地址</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>传媒精品频道</h4>
+        <p>专业内容出品与精品频道运营团队，以真实、克制、可持续的方式生产传媒精品内容，服务品牌、机构与观众。</p>
+      </div>
+      <div>
+        <h4>频道栏目</h4>
+        <ul>
+          <li><a href="#programs">精品栏目</a></li>
+          <li><a href="#services">精品服务</a></li>
+          <li><a href="#timeline">发展历程</a></li>
+          <li><a href="#voices">观点评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#programs">纪录片摄制</a></li>
+          <li><a href="#programs">人物访谈</a></li>
+          <li><a href="#programs">品牌内容</a></li>
+          <li><a href="#programs">频道运营托管</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约沟通</a></li>
+          <li><a href="#about">了解我们</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 传媒精品频道 版权所有</span>
+      <span>传媒精品内容 · 精品频道运营 · 内容传播复盘</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "传媒精品频道",
+  "alternateName": "传媒精品频道官网",
+  "description": "传媒精品频道是一家专注精品内容策划、纪实摄制、人物访谈与频道运营的传媒内容机构。",
+  "email": "hello@chuanmei-jingpin.example",
+  "areaServed": "中国",
+  "foundingDate": "2016",
+  "knowsAbout": ["传媒精品内容", "精品频道运营", "纪录片摄制", "品牌内容策划"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 卡片分类筛选
+  var chips = document.querySelectorAll('.chip');
+  var programs = document.querySelectorAll('#programGrid .program');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    programs.forEach(function(p){
+      var catOk = (currentCat === 'all') || (p.getAttribute('data-cat') === currentCat);
+      var title = (p.getAttribute('data-title') || '') + ' ' + p.textContent;
+      var qOk = !currentQuery || title.toLowerCase().indexOf(currentQuery) !== -1;
+      var show = catOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){
+      showToast('已筛选与“' + searchInput.value.trim() + '”相关的精品栏目');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery=''; applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var cnt = btn.querySelector('.cnt');
+      var on = btn.classList.toggle('on');
+      cnt.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 复制邮箱
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var mail = 'hello@chuanmei-jingpin.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('邮箱地址已复制');
+      }).catch(function(){ showToast('复制失败，请手动选择邮箱地址'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = mail; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('邮箱地址已复制'); }
+      catch(err){ showToast('复制失败，请手动选择邮箱地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 表单提交提示
+  var form = document.getElementById('ctaForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    var phone = document.getElementById('phoneInput').value.trim();
+    if(!name || !phone){
+      showToast('请先填写称呼与联系电话');
+      return;
+    }
+    showToast('已收到您的需求，我们会尽快与您联系');
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航锚点高亮
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href');
+    if(id && id.charAt(0) === '#'){
+      var el = document.querySelector(id);
+      if(el && el.tagName === 'SECTION'){ sections.push({id:id, el:el, link:a}); }
+    }
+  });
+  function highlight(){
+    var pos = window.scrollY + 160;
+    var active = null;
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos){ active = s; }
+    });
+    navLinks.forEach(function(a){ a.classList.remove('active'); });
+    if(active){ active.link.classList.add('active'); }
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
